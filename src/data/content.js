@@ -247,46 +247,66 @@ export const comparisonWithUs = [
   },
 ]
 
-export const includedFeatures = [
+export const pricingPlans = [
   {
-    title: 'Monthly reels',
-    body: 'Of your listings and your personal brand, filmed by us and edited in your style.',
+    id: 'free',
+    name: 'Free',
+    tagline: 'Try the system with one listing, no card required.',
+    price: { monthly: 0, yearly: 0 },
+    cta: { label: 'Start for free', style: 'secondary' },
+    features: [
+      '1 active listing on your sales website',
+      'Comment automation (“comment INFO”)',
+      'Leads land in a simple inbox',
+      'Community support',
+    ],
   },
   {
-    title: 'Calendar & publishing',
-    body: 'Scripts, covers, captions, and fully managed publishing.',
+    id: 'basic-pro',
+    featured: true,
+    badge: 'Most popular',
+    variants: {
+      basic: {
+        name: 'Basic',
+        tagline: 'Content and leads, handled every month.',
+        price: { monthly: 149, yearly: 119 },
+        features: [
+          'Monthly reels, filmed and edited by us',
+          'Calendar & fully managed publishing',
+          'Comment automation to DM & WhatsApp',
+          'Your branded sales website',
+          'Dashboard: leads and viewings',
+        ],
+      },
+      pro: {
+        name: 'Pro',
+        tagline: 'Everything in Basic, plus seller acquisition.',
+        price: { monthly: 299, yearly: 239 },
+        features: [
+          'Everything in Basic',
+          'Meta Ads campaigns for sellers',
+          'Your acquisition website',
+          'Valuation calculator & branded PDF',
+          'Automatic buyer & seller alerts',
+        ],
+      },
+    },
+    cta: { label: 'Book a demo', style: 'primary' },
   },
   {
-    title: 'Comment automation',
-    body: '“Comment INFO” and the listing lands automatically in their DM and on WhatsApp.',
-  },
-  {
-    title: 'Meta Ads campaigns',
-    body: 'Videos and ads built to win sellers who want to list with you.',
-  },
-  {
-    title: 'Your sales website',
-    body: 'Every listing, your brand, and an assistant — right in your bio link.',
-  },
-  {
-    title: 'Your dashboard',
-    body: 'All four lead types, waiting buyers, calendar, tasks and metrics.',
-  },
-  {
-    title: 'Automatic alerts',
-    body: 'To the buyer when a match appears; to you the moment a lead comes in.',
-  },
-  {
-    title: 'Monthly report',
-    body: 'Views per reel, conversations, leads and properties sold. What actually happened.',
-  },
-  {
-    title: 'Your acquisition website',
-    body: 'For sellers: real buyers by neighborhood, a four-step valuation, and photo/document upload.',
-  },
-  {
-    title: 'Calculator & PDF',
-    body: 'A valuation with your fees and the seller’s net, in a branded PDF.',
+    id: 'business',
+    name: 'Business',
+    tagline: 'Multiple agents or branches, one system.',
+    price: { monthly: null, yearly: null },
+    priceLabel: 'Custom',
+    cta: { label: 'Talk to sales', style: 'secondary' },
+    features: [
+      'Everything in Pro',
+      'Multiple agents or branches',
+      'Monthly performance report',
+      'Dedicated account manager',
+      'Priority support',
+    ],
   },
 ]
 
