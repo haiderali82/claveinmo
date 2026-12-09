@@ -9,7 +9,6 @@ logs
 npm-debug.log*
 
 # Editor
-.vscode/*
 !.vscode/extensions.json
 .idea
 *.suo
@@ -23,6 +22,5 @@ npm-debug.log*
 Thumbs.db
 
 # Env
-.env
-.env.*
 !.env.example
+config.bat
