@@ -1079,54 +1079,190 @@ section {
   background: var(--bg-soft);
 }
 
-.pricing__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 18px;
-  margin-bottom: 56px;
-}
-
-.pricing-feature {
+.pricing__toggle {
   display: flex;
-  gap: 14px;
+  width: fit-content;
+  align-items: center;
+  gap: 4px;
   background: var(--bg);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 20px;
+  border-radius: 999px;
+  padding: 4px;
+  margin: 0 auto 40px;
 }
 
-.pricing-feature__mark {
+.pricing__toggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.pricing__toggle button.is-active {
+  background: var(--bg-dark);
+  color: #fff;
+}
+
+.pricing__save {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.pricing__toggle button.is-active .pricing__save {
+  color: #ffb199;
+  background: rgba(255, 90, 54, 0.22);
+}
+
+.pricing__tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 28px;
+}
+
+.price-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+}
+
+.price-card--featured {
+  background: var(--bg-dark);
+  border-color: var(--border-dark);
+  color: var(--text-on-dark);
+  box-shadow: var(--shadow-lg);
+}
+
+.price-card--featured h3 {
+  color: #fff;
+}
+
+.price-card--featured .price-card__tagline,
+.price-card--featured .price-card__price span,
+.price-card--featured .price-card__note {
+  color: var(--text-on-dark-soft);
+}
+
+.price-card__badge {
+  position: absolute;
+  top: -14px;
+  left: 28px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.price-card__switch {
+  display: inline-flex;
+  align-self: flex-start;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  padding: 3px;
+  margin-bottom: 18px;
+}
+
+.price-card__switch button {
+  border: none;
+  background: transparent;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-on-dark-soft);
+  cursor: pointer;
+}
+
+.price-card__switch button.is-active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.price-card h3 {
+  margin: 0 0 8px;
+}
+
+.price-card__tagline {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  min-height: 40px;
+}
+
+.price-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 18px 0 2px;
+}
+
+.price-card__price strong {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+}
+
+.price-card__price span {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.price-card__note {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  margin-bottom: 20px;
+}
+
+.price-card .btn {
+  width: 100%;
+  margin: 20px 0 26px;
+}
+
+.price-card__features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.price-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.price-card__features li span {
   color: var(--accent);
   font-weight: 700;
 }
 
-.pricing-feature strong {
-  display: block;
-  margin-bottom: 4px;
-}
-
-.pricing__fee {
-  max-width: 640px;
-  margin: 0 auto;
+.pricing__footnote {
   text-align: center;
-  background: var(--bg-dark);
-  color: var(--text-on-dark);
-  border-radius: var(--radius-lg);
-  padding: 48px 40px;
-}
-
-.pricing__fee h3 {
-  color: #fff;
-  margin: 10px 0 18px;
-}
-
-.pricing__fee p {
-  color: var(--text-on-dark-soft);
-  margin-bottom: 14px;
-}
-
-.pricing__fee .btn {
-  margin-top: 20px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
 }
 
 /* ============ Clients ============ */
@@ -1309,8 +1445,13 @@ section {
 
   .showcase__body,
   .comparison__grid,
-  .stats__inner {
+  .stats__inner,
+  .pricing__tiers {
     grid-template-columns: 1fr;
+  }
+
+  .price-card--featured {
+    order: -1;
   }
 
   .showcase__body--reverse {
