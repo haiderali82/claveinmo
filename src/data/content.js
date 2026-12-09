@@ -293,7 +293,7 @@ export const includedFeatures = [
 export const clients = [
   {
     name: 'Harborview Realty · J. Freeman',
-    photo: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
+    photo: 'https://images.unsplash.com/photo-1591818873794-ba8279c7da8a?auto=format&fit=crop&w=200&q=80',
     description:
       'Listing and personal-brand reels filmed on set and on location, comment automation, and their own website with an assistant covering the whole regional portfolio.',
     stats: [
@@ -304,7 +304,7 @@ export const clients = [
   },
   {
     name: 'Meridian Homes · Westfield',
-    photo: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80',
+    photo: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
     description:
       'Eleven years in Westfield and a team that gets in front of the camera. Listing and office reels, templates, captions, and a bilingual website with an assistant.',
     stats: [
